@@ -9,3 +9,6 @@ Public site for Beam Hyperbarics. Static files only, served free by GitHub Pages
 Forms post to FormSubmit (formsubmit.co) for hello@beam.do. The first submission sends an activation email to hello@beam.do; confirm it once, then swap the endpoint for the hashed alias FormSubmit provides.
 
 The opening offer hides itself automatically after Saturday, December 5, 2026 (Austin time) via `data-expires`.
+
+Private pages (noindex, not linked anywhere): /founding/, /founding-vision/ and /founding-vision-brittney/.
+/founding-vision-brittney/ is generated from the same template as /founding-vision/ with only Brittney's contact details swapped in, so edits always apply to both.
