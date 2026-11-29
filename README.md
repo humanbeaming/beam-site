@@ -1,0 +1,11 @@
+# beam.do
+
+Public site for Beam Hyperbarics. Static files only, served free by GitHub Pages at beamhyperbarics.com (CNAME file). beam.do can point here later once its DNS is editable.
+
+- `index.html` Home
+- `join/` Membership (QR code destination: beam.do/join)
+- `assets/` shared CSS, JS and images
+
+Forms post to FormSubmit (formsubmit.co) for hello@beam.do. The first submission sends an activation email to hello@beam.do; confirm it once, then swap the endpoint for the hashed alias FormSubmit provides.
+
+The opening offer hides itself automatically after Saturday, December 5, 2026 (Austin time) via `data-expires`.
