@@ -38,7 +38,7 @@
         <li><a href="faq/">FAQ</a></li>
       </ul>
       <div class="nav-cta">
-        <a class="btn btn-ghost" href="contact/">Contact Us</a>
+        <a class="btn btn-ghost" href="#contact">Contact Us</a>
         <a class="btn btn-dark" href="join/">Become a Member</a>
       </div>
     </nav>
@@ -63,7 +63,7 @@
         <p class="lede">Beam Hyperbarics opens inside Kollective South Congress. Private sessions under physician oversight, in Class II, FDA-cleared hard-shell chambers. The only hyperbarics in downtown Austin.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="join/">Become a Member</a>
-          <a class="btn btn-ghost" href="contact/">Contact us to book</a>
+          <a class="btn btn-ghost" href="#contact">Contact us to book</a>
         </div>
         <div class="hero-meta">
           <span>Physician oversight</span>
@@ -225,7 +225,7 @@
           <p class="fine">Included every month with Beam Ritual.</p>
         </article>
       </div>
-      <p class="fine reveal" style="margin-top:24px">Members reserve sessions now. Public online booking opens soon; until then, <a href="contact/">contact us to book</a>.</p>
+      <p class="fine reveal" style="margin-top:24px">Members reserve sessions now. Public online booking opens soon; until then, <a href="#contact">contact us to book</a>.</p>
     </div>
   </section>
 
@@ -313,16 +313,43 @@
     </div>
   </section>
 
-  <!-- CTA band -->
-  <section class="section on-dark">
-    <div class="wrap cta-band reveal">
-      <div>
-        <h2>Opening January 1, 2027 at Kollective South Congress.</h2>
-        <p>Members reserve first. Questions or a session request? We will take it from here.</p>
+  <!-- Contact -->
+  <section class="section mist" id="contact">
+    <div class="wrap form-wrap">
+      <div class="reveal" style="display:flex;flex-direction:column;gap:20px">
+        <span class="eyebrow">Book a session or ask anything</span>
+        <h2 style="font-size:clamp(32px,3.8vw,46px)">Opening January 1, 2027 at Kollective South Congress.</h2>
+        <p class="lede">Public online booking opens soon. Until then, the Beam team books every session personally. Send a note and we will reach out.</p>
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <a class="text-link" style="align-self:flex-start" href="tel:+15122227721">512.222.7721</a>
+          <a class="text-link" style="align-self:flex-start" href="mailto:hello@beam.do">hello@beam.do</a>
+        </div>
+        <div class="btn-row" style="margin-top:6px"><a class="btn btn-primary" href="join/">Become a Member</a></div>
       </div>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="join/">Become a Member</a>
-        <a class="btn btn-ghost" href="contact/">Contact us to book</a>
+      <div class="reveal">
+        <form class="form" novalidate data-endpoint="https://formsubmit.co/ajax/hello@beam.do" data-subject="Beam contact" data-thanks="home-thanks">
+          <div class="field"><label for="h-name">Name</label><input id="h-name" name="Name" autocomplete="name" required></div>
+          <div class="field"><label for="h-phone">Phone <span class="opt">Optional</span></label><input id="h-phone" name="Phone" type="tel" autocomplete="tel"></div>
+          <div class="field full"><label for="h-email">Email</label><input id="h-email" name="Email" type="email" autocomplete="email" required></div>
+          <fieldset class="field full">
+            <legend>I am interested in</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="Interest" value="Booking a session at Kollective" checked><span>A session at Kollective</span></label>
+              <label class="choice"><input type="radio" name="Interest" value="Membership"><span>Membership</span></label>
+              <label class="choice"><input type="radio" name="Interest" value="Peace On Demand (north location)"><span>Peace On Demand</span></label>
+              <label class="choice"><input type="radio" name="Interest" value="Something else"><span>Something else</span></label>
+            </div>
+          </fieldset>
+          <div class="field full"><label for="h-msg">Message</label><textarea id="h-msg" name="Message" placeholder="Preferred days and times, questions, or anything we should know"></textarea></div>
+          <div class="hp" aria-hidden="true"><input name="_honey" tabindex="-1" autocomplete="off"></div>
+          <p class="form-err" role="alert"></p>
+          <div class="actions"><span></span><button class="btn btn-primary" type="submit">Send</button></div>
+        </form>
+        <div class="thanks" id="home-thanks" hidden>
+          <span class="eyebrow">Received</span>
+          <h3>Thank you.</h3>
+          <p>The Beam team will reach out shortly. For anything urgent, call <a href="tel:+15122227721">512.222.7721</a>.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -350,7 +377,6 @@
         <ul>
           <li><a href="join/">Membership</a></li>
           <li><a href="pricing/">Pricing</a></li>
-          <li><a href="founding/">Founding Membership</a></li>
           <li><a href="safety/">Safety and Medical Oversight</a></li>
           <li><a href="chambers/">Our Chambers</a></li>
         </ul>
