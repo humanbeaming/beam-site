@@ -317,3 +317,4 @@ fieldset.field{border:0;padding:0;margin:0}
   .btn-row .btn{flex:1 1 auto}
 }
 [hidden]{display:none!important}
+@media (max-width:960px){.ethos>[style*="sticky"],.form-wrap>[style*="sticky"]{position:static!important}}
