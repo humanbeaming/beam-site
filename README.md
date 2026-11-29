@@ -10,5 +10,5 @@ Forms post to FormSubmit (formsubmit.co) for hello@beam.do. The first submission
 
 The opening offer hides itself automatically after Saturday, December 5, 2026 (Austin time) via `data-expires`.
 
-Private pages (noindex, not linked anywhere): /founding/, /founding-brittney/ (old /founding-vision/ links forward to /founding/).
+Private pages (noindex, not linked anywhere): /founding/, /founding-brittney/, /join-v1/ (archived Membership page) (old /founding-vision/ links forward to /founding/).
 /founding-brittney/ is generated from the same template as /founding/ with only Brittney's contact details swapped in, so edits always apply to both.
