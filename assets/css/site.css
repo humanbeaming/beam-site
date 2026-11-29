@@ -318,3 +318,11 @@ fieldset.field{border:0;padding:0;margin:0}
 }
 [hidden]{display:none!important}
 @media (max-width:960px){.ethos>[style*="sticky"],.form-wrap>[style*="sticky"]{position:static!important}}
+.coming .models.renders{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.render{border-radius:12px;overflow:hidden;background:#fff;position:relative}
+.render img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 62%}
+.render .cap{position:absolute;left:0;right:0;bottom:0;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px;background:linear-gradient(0deg,rgba(14,27,44,.85),rgba(14,27,44,0))}
+.render .cap b{font-family:var(--head);font-size:18px;font-weight:600;color:#fff}
+.render .cap span{font-size:12px;color:var(--on-dark-2)}
+@media (max-width:960px){.coming .models.renders{max-width:560px}}
+@media (max-width:640px){.render .cap{flex-direction:column;align-items:flex-start;gap:6px}.render .cap b{font-size:16px}}
