@@ -361,3 +361,7 @@ fieldset.field{border:0;padding:0;margin:0}
 .rv-score span:last-child{font-size:14px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.rv-track-wrap{overflow-x:auto}}
 @media (max-width:960px){.rv-strip{grid-template-columns:1fr}.rv-card{flex-basis:280px}.rv-squat .rv-card{flex-basis:250px}}
+
+.rv-track-wrap{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.rv-track-wrap.rv-dragging{cursor:grabbing}
+.rv-track-wrap.rv-dragging .rv-card{pointer-events:none}
