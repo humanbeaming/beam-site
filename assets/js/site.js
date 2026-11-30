@@ -87,3 +87,24 @@
   });
 })();
 document.querySelectorAll('[data-loc]').forEach(function(a){a.addEventListener('click',function(){var i=document.querySelector('input[name="Interest"][value="'+a.getAttribute('data-loc')+'"]');if(i)i.checked=true;});});
+// Review marquee: continuous loop, pauses on hover or touch
+(function(){
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('.rv-track').forEach(function(track){
+    var wrap=track.parentElement, secs=parseFloat(track.getAttribute('data-secs'))||100;
+    var n=track.children.length/2, w=0, x=0, last=null, paused=false, resume;
+    function measure(){ w=track.children[n].offsetLeft-track.children[0].offsetLeft;
+      while(track.scrollWidth < wrap.clientWidth+w && track.children.length<200){
+        for(var i=0;i<n;i++) track.appendChild(track.children[i].cloneNode(true)); } }
+    measure(); window.addEventListener('resize',measure);
+    wrap.addEventListener('mouseenter',function(){paused=true;});
+    wrap.addEventListener('mouseleave',function(){paused=false;});
+    wrap.addEventListener('touchstart',function(){paused=true;clearTimeout(resume);},{passive:true});
+    wrap.addEventListener('touchend',function(){resume=setTimeout(function(){paused=false;},2500);},{passive:true});
+    function step(t){
+      if(last!==null && !paused && w>0){ x+=(t-last)/1000*(w/secs); if(x>=w) x-=w; track.style.transform='translate3d('+(-x)+'px,0,0)'; }
+      last=t; requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  });
+})();
