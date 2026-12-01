@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beam @ Kollective | Wellness Session Intake & Waiver</title>
+<meta name="theme-color" content="#0b2a3c">
+<link rel="icon" href="../assets/img/favicon.png">
+<style>
+  :root{--navy:#0b2a3c;--ink:#1d2b36;--muted:#5b6b77;--line:#dfe5ea;--bg:#f4f7f9;--accent:#1f8fbf;--err:#b42318}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);font-size:16px;line-height:1.45}
+  header{background:var(--navy);color:#fff;padding:28px 20px 22px}
+  header .wrap{max-width:760px;margin:0 auto}
+  header h1{margin:0;font-size:26px;letter-spacing:.01em}
+  header p{margin:6px 0 0;color:#b9cdd9;font-size:14px}
+  main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}
+  .card h2{margin:0 0 4px;font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--navy)}
+  .card .sub{margin:0 0 14px;color:var(--muted);font-size:14px}
+  label.q{display:block;font-weight:600;margin:14px 0 6px;font-size:15px}
+  label.q .req{color:var(--err)}
+  .hint{font-weight:400;color:var(--muted);font-size:13px}
+  input[type=text],input[type=email],input[type=tel],input[type=date],textarea,select{width:100%;padding:11px 12px;border:1px solid #c9d3da;border-radius:8px;font:inherit;background:#fff}
+  textarea{min-height:76px;resize:vertical}
+  input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);border-color:transparent}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+  @media(max-width:560px){.row{grid-template-columns:1fr}}
+  .opts{display:flex;flex-direction:column;gap:8px}
+  .opts.inline{flex-direction:row;flex-wrap:wrap;gap:8px}
+  .opt{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;font-size:15px}
+  .opt input{margin-top:3px;accent-color:var(--navy)}
+  .opts.inline .opt{min-width:84px}
+  .explain{margin-top:8px;display:none}
+  .explain.show{display:block}
+  .screen{border-top:1px solid var(--line);padding-top:4px}
+  .waiver p{font-size:14.5px;margin:0 0 12px}
+  .waiver p.h4{font-weight:700;color:var(--navy);margin:20px 0 6px}
+  .waiver ul{margin:0 0 12px;padding-left:20px;font-size:14.5px}
+  .waiver li{margin-bottom:4px}
+  .init{display:flex;align-items:center;gap:10px;margin:4px 0 18px}
+  .init input{width:110px;text-transform:uppercase}
+  .sigbox{border:1.5px dashed #9fb0bc;border-radius:10px;background:#fbfcfd;position:relative;touch-action:none}
+  .sigbox canvas{display:block;width:100%;height:170px;border-radius:10px}
+  .sigbox .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#a5b3bd;pointer-events:none;font-size:15px}
+  .linkbtn{background:none;border:0;color:var(--accent);font:inherit;font-size:14px;padding:6px 0;cursor:pointer}
+  .minor{display:none;background:#fff8e6;border:1px solid #f5d38a;border-radius:8px;padding:12px;margin-top:12px}
+  .minor.show{display:block}
+  .err{color:var(--err);font-size:13px;margin-top:4px;display:none}
+  .err.on{display:block}
+  .bad,.bad .opt{border-color:var(--err)!important}
+  button.submit{width:100%;padding:16px;border:0;border-radius:10px;background:var(--navy);color:#fff;font-size:17px;font-weight:600;cursor:pointer}
+  button.submit:disabled{opacity:.6;cursor:wait}
+    .done{text-align:center;padding:40px 20px}
+  .done h2{font-size:22px;text-transform:none;letter-spacing:0}
+  footer{max-width:760px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:12.5px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Beam @ Kollective</h1>
+  <p>Wellness Session Intake &amp; Waiver</p>
+</div></header>
+
+<main id="app">
+<form id="f" novalidate>
+
+  <section class="card">
+    <h2>Your Information</h2>
+    <p class="sub">Please complete this form before your first session. It takes about 5 minutes.</p>
+    <label class="q">Email <span class="req">*</span></label>
+    <input type="email" name="email" required autocomplete="email"><div class="err">Please enter a valid email.</div>
+    <div class="row">
+      <div><label class="q">First Name <span class="req">*</span></label><input type="text" name="firstName" required autocomplete="given-name"><div class="err">Required</div></div>
+      <div><label class="q">Last Name <span class="req">*</span></label><input type="text" name="lastName" required autocomplete="family-name"><div class="err">Required</div></div>
+    </div>
+    <label class="q">Address <span class="req">*</span></label>
+    <input type="text" name="address" required autocomplete="street-address" placeholder="Street, City, State, ZIP"><div class="err">Required</div>
+    <div class="row">
+      <div><label class="q">Phone Number <span class="req">*</span></label><input type="tel" name="phone" required autocomplete="tel"><div class="err">Required</div></div>
+      <div><label class="q">Date of Birth <span class="req">*</span></label><input type="date" name="dob" required><div class="err">Required</div></div>
+    </div>
+    <label class="q">Gender <span class="req">*</span></label>
+    <div class="opts inline" data-radio="gender" data-required>
+      <label class="opt"><input type="radio" name="gender" value="Male">Male</label>
+      <label class="opt"><input type="radio" name="gender" value="Female">Female</label>
+      <label class="opt"><input type="radio" name="gender" value="Prefer not to say">Prefer not to say</label>
+    </div><div class="err">Please choose one.</div>
+
+    <div class="minor" id="minorBox">
+      <b>This client is under 18.</b> A parent or legal guardian must complete and sign this form.
+      <div class="row">
+        <div><label class="q">Parent/Guardian Full Name <span class="req">*</span></label><input type="text" name="guardianName"><div class="err">Required for minors</div></div>
+        <div><label class="q">Relationship to Client <span class="req">*</span></label><input type="text" name="guardianRelationship"><div class="err">Required for minors</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Emergency Contact</h2>
+    <div class="row">
+      <div><label class="q">Name <span class="req">*</span></label><input type="text" name="ecName" required><div class="err">Required</div></div>
+      <div><label class="q">Phone <span class="req">*</span></label><input type="tel" name="ecPhone" required><div class="err">Required</div></div>
+    </div>
+    <label class="q">Relationship <span class="req">*</span></label>
+    <input type="text" name="ecRelationship" required><div class="err">Required</div>
+  </section>
+
+  <section class="card">
+    <h2>Goals &amp; Referral</h2>
+    <label class="q">What brings you to Beam? <span class="req">*</span></label>
+    <div class="opts" data-radio="reason" data-required>
+      <label class="opt"><input type="radio" name="reason" value="General health, wellness & longevity">General health, wellness &amp; longevity</label>
+      <label class="opt"><input type="radio" name="reason" value="Performance & recovery">Performance &amp; recovery</label>
+      <label class="opt"><input type="radio" name="reason" value="Relaxation & stress relief">Relaxation &amp; stress relief</label>
+      <label class="opt"><input type="radio" name="reason" value="Other">Other</label>
+    </div><div class="err">Please choose one.</div>
+    <label class="q">Please describe your goals <span class="hint">(optional)</span></label>
+    <textarea name="goals"></textarea>
+    <label class="q">How did you hear about us? <span class="req">*</span></label>
+    <select name="heardFrom" required>
+      <option value="">Select one</option>
+      <option>Instagram</option><option>Google</option><option>Friend or family</option>
+      <option>Physician referral</option><option>Practitioner referral</option>
+      <option>Kollective</option><option>Event</option><option>Other</option>
+    </select><div class="err">Please choose one.</div>
+    <label class="q">Name of referrer <span class="hint">(optional)</span></label>
+    <input type="text" name="referrer">
+  </section>
+
+  <section class="card">
+    <h2>Health Screening</h2>
+    <p class="sub">Beam staff review your answers before your first session. A "Yes" does not automatically rule you out, but staff may ask you to check with your own physician first.</p>
+
+    <label class="q">Are you currently taking any of the following medications? <span class="req">*</span></label>
+    <div class="opts" data-check="medications" data-required>
+      <label class="opt"><input type="checkbox" name="medications" value="Doxorubicin (Adriamycin)">Doxorubicin (Adriamycin)</label>
+      <label class="opt"><input type="checkbox" name="medications" value="Bleomycin">Bleomycin</label>
+      <label class="opt"><input type="checkbox" name="medications" value="Cisplatin">Cisplatin</label>
+      <label class="opt"><input type="checkbox" name="medications" value="Disulfiram (Antabuse)">Disulfiram (Antabuse)</label>
+      <label class="opt"><input type="checkbox" name="medications" value="Mafenide acetate (Sulfamylon)">Mafenide acetate (Sulfamylon)</label>
+      <label class="opt"><input type="checkbox" name="medications" value="NONE of the above" data-none>NONE of the above</label>
+    </div><div class="err">Please select at least one.</div>
+
+    <div id="screening"></div>
+
+    <label class="q">Any other conditions, medications, or recent surgeries we should know about? <span class="hint">(optional)</span></label>
+    <textarea name="otherConditions"></textarea>
+  </section>
+
+  <section class="card waiver">
+    <h2>Waiver &amp; Release</h2>
+    <p class="sub">Please read each section and initial where indicated.</p>
+<p><b>Wellness and Performance Hyperbaric Session Agreement, Assumption of Risk and Release</b></p>
+<p>This agreement is between the member named below ("Member") and Beam Wellness MSO LLC, doing business as Beam Hyperbarics ("Beam"). It covers every hyperbaric session the Member completes with Beam at Kollective, 200 Academy Drive, Suite 100, Austin, Texas 78704. Member signs it together with the health intake on this form ("Intake Form").</p>
+<p class="h4">1. Purpose of sessions</p>
+<p>Beam sessions are elective wellness and performance experiences in a pressurized chamber. They are not medical treatment. Beam does not diagnose, treat, cure or prevent any disease or condition, and makes no promise of any specific result.</p>
+<p>Sessions are not a substitute for care from Member's own physician. Member should not stop or change any medical care because of a Beam session.</p>
+<p class="h4">2. No medical supervision</p>
+<p>Member understands that sessions are not supervised by a physician or other licensed medical provider. Beam staff are trained chamber operators, not medical providers. Member chooses to take part on this basis.</p>
+<div class="init"><input type="text" name="init1" maxlength="5" required placeholder="Initials"><span class="hint">Initial here <span class="req">*</span></span></div>
+<p class="h4">3. Health screening</p>
+<p>Before the first session, Member completes the Intake Form. Member confirms that:</p>
+<ul><li>Every answer on the Intake Form is complete and accurate</li><li>Member has disclosed every condition, medication, surgery and pregnancy listed on it</li><li>Member will tell Beam staff before each session about any change in health, including a cold, congestion, ear or sinus problem, new medication or recent surgery</li><li>Beam may decline or end any session based on the Intake Form or how Member presents that day</li></ul>
+<p>If Member is unsure whether a session is right for them, Member will consult their own physician first.</p>
+<div class="init"><input type="text" name="init2" maxlength="5" required placeholder="Initials"><span class="hint">Initial here <span class="req">*</span></span></div>
+<p class="h4">4. Known risks</p>
+<p>Member understands that hyperbaric sessions carry risks, including:</p>
+<ul><li>Ear, sinus or tooth pressure and pain, and in rare cases eardrum injury</li><li>Anxiety or claustrophobia in an enclosed chamber</li><li>Fatigue, lightheadedness or headache after a session</li><li>Temporary changes in vision</li><li>Rare lung injury from pressure change</li><li>Fire risk in an oxygen-rich setting if session rules are not followed</li><li>Risks not yet known or listed here</li></ul>
+<p>Beam has explained these risks, and Member has had the chance to ask questions.</p>
+<div class="init"><input type="text" name="init3" maxlength="5" required placeholder="Initials"><span class="hint">Initial here <span class="req">*</span></span></div>
+<p class="h4">5. Member responsibilities and session rules</p>
+<p>Member will:</p>
+<ul><li>Follow all staff instructions and posted chamber rules</li><li>Bring nothing into the chamber that staff have not approved, including phones, lighters, heat sources, and oil- or alcohol-based products</li><li>Equalize ear pressure as shown, and signal staff right away if discomfort does not ease</li><li>Not take part under the influence of alcohol or drugs</li><li>Ask staff to stop the session at any time Member feels unwell or wants to exit</li></ul>
+<p class="h4">6. Emergencies</p>
+<p>Staff will stop the session and help Member exit the chamber if a problem arises. Member authorizes Beam to call 911 and arrange emergency transport if needed. Member is responsible for any resulting medical costs.</p>
+<p class="h4">7. Assumption of risk and release</p>
+<p><b>MEMBER KNOWINGLY AND VOLUNTARILY ASSUMES ALL RISKS OF TAKING PART IN HYPERBARIC SESSIONS, KNOWN AND UNKNOWN.</b></p>
+<p><b>TO THE FULLEST EXTENT ALLOWED BY TEXAS LAW, MEMBER RELEASES, WAIVES AND AGREES NOT TO SUE BEAM, KOLLECTIVE, AND THEIR OWNERS, OFFICERS, EMPLOYEES, CONTRACTORS AND AGENTS ("RELEASED PARTIES") FOR ANY INJURY, ILLNESS, DEATH OR LOSS ARISING FROM MEMBER'S SESSIONS, INCLUDING CLAIMS CAUSED BY THE ORDINARY NEGLIGENCE OF THE RELEASED PARTIES.</b></p>
+<p>This release does not cover gross negligence or intentional misconduct. Member agrees to indemnify the Released Parties for claims arising from Member's false or incomplete Intake Form answers or failure to follow session rules.</p>
+<div class="init"><input type="text" name="init4" maxlength="5" required placeholder="Initials"><span class="hint">Initial here <span class="req">*</span></span></div>
+<p class="h4">8. Feedback and media (optional)</p>
+<p>Feedback Member shares may be used, without Member's name, to improve the Beam experience.</p>
+<label class="q">Use of my name, photo, video or story in marketing <span class="req">*</span></label>
+    <div class="opts" data-radio="media" data-required>
+      <label class="opt"><input type="radio" name="media" value="I agree">I agree that Beam may use my name, photo, video or story in marketing</label>
+      <label class="opt"><input type="radio" name="media" value="I do not agree">I do not agree</label>
+    </div><div class="err">Please choose one.</div>
+<p class="h4">9. General terms</p>
+<p>This agreement applies to all current and future sessions until Member revokes it in writing. Texas law governs. If any part is found unenforceable, the rest remains in effect. This agreement and the Intake Form are the full agreement on this subject.</p>
+<p>If Member is under 18, the parent or legal guardian signing below agrees to this agreement on Member's behalf and for themself.</p>
+
+    <div data-check="readAll" data-required>
+      <label class="opt"><input type="checkbox" name="readAll" value="Yes"><span><b>I HAVE READ THIS AGREEMENT, UNDERSTAND THAT I AM GIVING UP LEGAL RIGHTS, AND SIGN IT VOLUNTARILY.</b></span></label>
+    </div><div class="err">Please confirm.</div>
+
+    <label class="q"><span id="sigLabel">Signature</span> <span class="req">*</span> <span class="hint">(sign with your finger or mouse)</span></label>
+    <div class="sigbox" id="sigWrap"><canvas id="sig"></canvas><div class="ph" id="sigPh">Sign here</div></div>
+    <button type="button" class="linkbtn" id="sigClear">Clear signature</button>
+    <div class="err">Please sign.</div>
+    <label class="q">Full legal name <span class="req">*</span></label>
+    <input type="text" name="signatureName" required><div class="err">Required</div>
+    <p class="hint" style="margin-top:10px">Date: <span id="today"></span></p>
+  </section>
+
+  <button class="submit" type="submit" id="submitBtn">Submit Intake &amp; Waiver</button>
+  <p class="err" id="submitErr" style="text-align:center;margin-top:10px"></p>
+</form>
+</main>
+
+<footer>
+  Beam Wellness MSO LLC, doing business as Beam Hyperbarics &middot; at Kollective, 200 Academy Drive, Suite 100, Austin, TX 78704<br>
+  3818 Spicewood Springs Rd, Suite 300, Austin, TX 78759 &middot; hello@beam.do &middot; 512-222-7721
+</footer>
+
+<script>
+(function(){
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbypwfbGaRVMzevmBhSHsyJfvcr2dU5QIt5AghCP4SZlBnY3WwkcLfb3BthFVNrsJF6M/exec';
+  var f = document.getElementById('f');
+  document.getElementById('today').textContent = new Date().toLocaleDateString();
+
+  // Yes/No screening questions with "If yes, explain"
+  var SCREEN = [
+    ['copd','Do you have chronic obstructive pulmonary disease (COPD)?'],
+    ['implant','Do you have an intrathecal pain pump or any electro stimulation implant device (pacemaker, nerve stimulator, etc.)?'],
+    ['pregnant','Are you pregnant or could you be pregnant?'],
+    ['seizures','Do you have a history of epilepsy or seizures?'],
+    ['earSinus','Do you have any inner ear, sinus, or respiratory disorders?'],
+    ['lungs','Do you have any history of lung complications, scarring on your lungs, or a collapsed lung?'],
+    ['eyeSurgery','Have you ever had eye surgery (other than LASIK), or do you have severe vision complications?'],
+    ['equalizing','Do you have any issues equalizing the pressure in your ears (for example when flying)?'],
+    ['claustrophobia','Do you have a history of claustrophobia?'],
+    ['spherocytosis','Do you have congenital spherocytosis? <span class="hint">(a rare inherited red blood cell disorder; most people answer No)</span>'],
+    ['diabetic','Are you diabetic?'],
+    ['illness','Do you currently have a cold, flu, fever, or congestion?']
+  ];
+  var box = document.getElementById('screening');
+  SCREEN.forEach(function(q){
+    var d = document.createElement('div'); d.className = 'screen';
+    d.innerHTML = '<label class="q">'+q[1]+' <span class="req">*</span></label>'+
+      '<div class="opts inline" data-radio="'+q[0]+'" data-required>'+
+      '<label class="opt"><input type="radio" name="'+q[0]+'" value="No">No</label>'+
+      '<label class="opt"><input type="radio" name="'+q[0]+'" value="Yes">Yes</label></div>'+
+      '<div class="err">Please answer.</div>'+
+      '<div class="explain"><input type="text" name="'+q[0]+'_detail" placeholder="If yes, please explain"></div>';
+    box.appendChild(d);
+    d.querySelectorAll('input[type=radio]').forEach(function(r){
+      r.addEventListener('change', function(){ d.querySelector('.explain').classList.toggle('show', r.value==='Yes' && r.checked); });
+    });
+  });
+
+  // NONE of the above is exclusive
+  f.querySelectorAll('input[name=medications]').forEach(function(c){
+    c.addEventListener('change', function(){
+      if (!c.checked) return;
+      f.querySelectorAll('input[name=medications]').forEach(function(o){
+        if (o!==c && (c.hasAttribute('data-none') || o.hasAttribute('data-none'))) o.checked = false;
+      });
+    });
+  });
+
+  // Minor detection
+  function isMinor(){
+    var v = f.dob.value; if (!v) return false;
+    var d = new Date(v+'T00:00:00'), n = new Date(), age = n.getFullYear()-d.getFullYear();
+    var m = n.getMonth()-d.getMonth(); if (m<0 || (m===0 && n.getDate()<d.getDate())) age--;
+    return age < 18;
+  }
+  f.dob.addEventListener('change', function(){
+    var m = isMinor();
+    document.getElementById('minorBox').classList.toggle('show', m);
+    document.getElementById('sigLabel').textContent = m ? 'Parent/Guardian Signature' : 'Signature';
+  });
+
+  // Signature pad
+  var cv = document.getElementById('sig'), ctx = cv.getContext('2d'), drawing=false, signed=false, last=null;
+  function sizeCanvas(){
+    var r = cv.getBoundingClientRect(), dpr = window.devicePixelRatio||1, keep = signed ? cv.toDataURL() : null;
+    cv.width = r.width*dpr; cv.height = r.height*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.lineWidth=2.2; ctx.lineCap='round'; ctx.lineJoin='round'; ctx.strokeStyle='#0b2a3c';
+    if (keep){ var img=new Image(); img.onload=function(){ ctx.drawImage(img,0,0,r.width,r.height); }; img.src=keep; }
+  }
+  sizeCanvas(); window.addEventListener('resize', sizeCanvas);
+  function pt(e){ var r=cv.getBoundingClientRect(); return {x:e.clientX-r.left, y:e.clientY-r.top}; }
+  cv.addEventListener('pointerdown', function(e){ drawing=true; last=pt(e); cv.setPointerCapture(e.pointerId); e.preventDefault(); });
+  cv.addEventListener('pointermove', function(e){ if(!drawing) return; var p=pt(e);
+    ctx.beginPath(); ctx.moveTo(last.x,last.y); ctx.lineTo(p.x,p.y); ctx.stroke(); last=p;
+    if(!signed){ signed=true; document.getElementById('sigPh').style.display='none'; } });
+  ['pointerup','pointerleave','pointercancel'].forEach(function(t){ cv.addEventListener(t, function(){ drawing=false; }); });
+  document.getElementById('sigClear').onclick = function(){ ctx.clearRect(0,0,cv.width,cv.height); signed=false; document.getElementById('sigPh').style.display='flex'; };
+
+  // Validation
+  function flag(el, errEl){
+    el.classList.add('bad');
+    var e = errEl || el.nextElementSibling;
+    if (e && e.classList.contains('err')) e.classList.add('on');
+  }
+  function validate(){
+    var first=null, ok=true;
+    function fail(el, errEl){ ok=false; flag(el, errEl); if(!first) first=el; }
+    f.querySelectorAll('.bad').forEach(function(x){ x.classList.remove('bad'); });
+    f.querySelectorAll('.err.on').forEach(function(x){ x.classList.remove('on'); });
+    f.querySelectorAll('input[required],select[required],textarea[required]').forEach(function(el){
+      var v = el.value.trim(), bad = !v || (el.type==='email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v));
+      if (bad) fail(el);
+    });
+    if (isMinor()) ['guardianName','guardianRelationship'].forEach(function(n){ if(!f[n].value.trim()) fail(f[n]); });
+    f.querySelectorAll('[data-required]').forEach(function(g){
+      var n = g.getAttribute('data-radio')||g.getAttribute('data-check');
+      if (!f.querySelector('input[name="'+n+'"]:checked')) fail(g);
+    });
+    var sw = document.getElementById('sigWrap');
+    if (!signed) fail(sw, document.getElementById('sigClear').nextElementSibling);
+    if (first) first.scrollIntoView({behavior:'smooth', block:'center'});
+    return ok;
+  }
+
+  // Clear an error as soon as the field is fixed
+  function clearNear(t){
+    var g = t.closest('[data-radio],[data-check]') || t;
+    g.classList.remove('bad');
+    var e = g.nextElementSibling; if (e && e.classList.contains('err')) e.classList.remove('on');
+  }
+  f.addEventListener('input', function(e){ clearNear(e.target); });
+  f.addEventListener('change', function(e){ clearNear(e.target); });
+  cv.addEventListener('pointerup', function(){ if (signed){ var w=document.getElementById('sigWrap'); w.classList.remove('bad'); document.getElementById('sigClear').nextElementSibling.classList.remove('on'); } });
+
+  function collect(){
+    var a = {};
+    ['email','firstName','lastName','address','phone','dob','ecName','ecPhone','ecRelationship','goals','heardFrom',
+     'referrer','otherConditions','init1','init2','init3','init4','signatureName','guardianName','guardianRelationship'].forEach(function(n){
+      a[n] = (f[n] && f[n].value || '').trim();
+    });
+    if (!isMinor()){ a.guardianName=''; a.guardianRelationship=''; }
+    ['gender','reason','media'].forEach(function(n){ var c=f.querySelector('input[name="'+n+'"]:checked'); a[n]=c?c.value:''; });
+    a.medications = Array.prototype.map.call(f.querySelectorAll('input[name=medications]:checked'), function(c){ return c.value; }).join('; ');
+    a.readAll = f.readAll.checked ? 'Yes' : '';
+    SCREEN.forEach(function(q){
+      var c=f.querySelector('input[name="'+q[0]+'"]:checked'), v=c?c.value:'';
+      var d=(f[q[0]+'_detail']||{}).value||''; a[q[0]] = (v==='Yes' && d.trim()) ? 'Yes: '+d.trim() : v;
+    });
+    ['init1','init2','init3','init4'].forEach(function(n){ a[n]=a[n].toUpperCase(); });
+    return a;
+  }
+
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var errEl = document.getElementById('submitErr'); errEl.classList.remove('on');
+    if (!validate()){ errEl.textContent='Please complete the highlighted fields.'; errEl.classList.add('on'); return; }
+    var btn = document.getElementById('submitBtn'); btn.disabled=true; btn.textContent='Submitting...';
+    var payload = { answers: collect(), signature: cv.toDataURL('image/png') };
+    fetch(ENDPOINT, { method: 'POST', credentials: 'omit', redirect: 'follow',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) })
+      .then(function(res){ return res.json(); })
+      .then(function(r){ if (r && r.ok) done(r.id); else throw new Error(r && r.error || 'Submission failed'); })
+      .catch(function(err){
+        btn.disabled=false; btn.textContent='Submit Intake & Waiver';
+        errEl.textContent='Something went wrong: '+(err && err.message || err)+'. Please try again or call 512-222-7721.'; errEl.classList.add('on');
+      });
+  });
+
+  function done(id){
+    document.getElementById('app').innerHTML =
+      '<section class="card done"><h2>Thank you, you are all set.</h2>'+
+      '<p>Your intake and waiver have been received. A copy has been sent to your email.</p>'+
+      '<p class="hint">Reference: '+id+'</p></section>';
+    window.scrollTo(0,0);
+  }
+})();
+</script>
+</body>
+</html>
