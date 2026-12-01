@@ -369,7 +369,7 @@ fieldset.field{border:0;padding:0;margin:0}
 .card.tint{background:linear-gradient(180deg,#F3EFFB 0%,#E9F7FD 100%);border-color:rgba(106,79,160,.30)}
 .card.tint p{color:#3E4A5C}
 .offer-top{display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:rgba(14,27,44,.72);border:1px solid rgba(56,196,240,.45);border-radius:999px;padding:9px 18px 9px 12px;color:#fff;font-weight:600;font-size:14px;letter-spacing:.02em;margin-bottom:18px}
-.seat-dots{display:flex;gap:6px}.seat-dots span{width:14px;height:14px;border-radius:50%;border:2px solid var(--blue);background:rgba(56,196,240,.35)}
+.seat-dots{display:flex;gap:6px}.seat-dots span{width:14px;height:14px;border-radius:50%;border:2px solid var(--blue);background:transparent}.seat-dots span.taken{background:var(--blue)}
 .offer-head{font-family:var(--head);font-weight:600;color:#fff;font-size:clamp(20px,2.4vw,26px);line-height:1.3;margin:0 0 14px}
 .offer-head b{color:var(--blue);font-weight:700}
 @media(max-width:600px){.offer-top{border-radius:18px;font-size:13px}}
