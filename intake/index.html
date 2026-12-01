@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beam Hyperbarics | Hyperbaric Intake, Waiver & Consent</title>
+<meta name="theme-color" content="#0b2a3c">
+<link rel="icon" href="../assets/img/favicon.png">
+<style>
+  :root{--navy:#0b2a3c;--ink:#1d2b36;--muted:#5b6b77;--line:#dfe5ea;--bg:#f4f7f9;--accent:#1f8fbf;--err:#b42318}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);font-size:16px;line-height:1.45}
+  header{background:var(--navy);color:#fff;padding:28px 20px 22px}
+  header .wrap{max-width:760px;margin:0 auto}
+  header h1{margin:0;font-size:26px;letter-spacing:.01em}
+  header p{margin:6px 0 0;color:#b9cdd9;font-size:14px}
+  main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}
+  .card h2{margin:0 0 4px;font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--navy)}
+  .card .sub{margin:0 0 14px;color:var(--muted);font-size:14px}
+  label.q{display:block;font-weight:600;margin:14px 0 6px;font-size:15px}
+  label.q .req{color:var(--err)}
+  .hint{font-weight:400;color:var(--muted);font-size:13px}
+  input[type=text],input[type=email],input[type=tel],input[type=date],textarea,select{width:100%;padding:11px 12px;border:1px solid #c9d3da;border-radius:8px;font:inherit;background:#fff}
+  textarea{min-height:76px;resize:vertical}
+  input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);border-color:transparent}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+  @media(max-width:560px){.row{grid-template-columns:1fr}}
+  .opts{display:flex;flex-direction:column;gap:8px}
+  .opts.inline{flex-direction:row;flex-wrap:wrap;gap:8px}
+  .opt{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;font-size:15px}
+  .opt input{margin-top:3px;accent-color:var(--navy)}
+  .opts.inline .opt{min-width:84px}
+  .explain{margin-top:8px;display:none}
+  .explain.show{display:block}
+  .screen{border-top:1px solid var(--line);padding-top:4px}
+  .waiver p{font-size:14.5px;margin:0 0 12px}
+  .waiver p.h4{font-weight:700;color:var(--navy);margin:20px 0 6px}
+  .waiver ul{margin:0 0 12px;padding-left:20px;font-size:14.5px}
+  .waiver li{margin-bottom:4px}
+  .init{display:flex;align-items:center;gap:10px;margin:4px 0 18px}
+  .init input{width:110px;text-transform:uppercase}
+  .sigbox{border:1.5px dashed #9fb0bc;border-radius:10px;background:#fbfcfd;position:relative;touch-action:none}
+  .sigbox canvas{display:block;width:100%;height:170px;border-radius:10px}
+  .sigbox .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#a5b3bd;pointer-events:none;font-size:15px}
+  .linkbtn{background:none;border:0;color:var(--accent);font:inherit;font-size:14px;padding:6px 0;cursor:pointer}
+  .minor{display:none;background:#fff8e6;border:1px solid #f5d38a;border-radius:8px;padding:12px;margin-top:12px}
+  .minor.show{display:block}
+  .err{color:var(--err);font-size:13px;margin-top:4px;display:none}
+  .err.on{display:block}
+  .bad,.bad .opt{border-color:var(--err)!important}
+  button.submit{width:100%;padding:16px;border:0;border-radius:10px;background:var(--navy);color:#fff;font-size:17px;font-weight:600;cursor:pointer}
+  button.submit:disabled{opacity:.6;cursor:wait}
+    .done{text-align:center;padding:40px 20px}
+  .done h2{font-size:22px;text-transform:none;letter-spacing:0}
+  footer{max-width:760px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:12.5px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Beam Hyperbarics</h1>
+  <p>Hyperbaric Intake, Waiver &amp; Consent</p>
+</div></header>
+
+<main id="app">
+<form id="f" novalidate>
+
+  <section class="card">
+    <h2>Your Information</h2>
+    <p class="sub">Please complete this form before your first session. It takes about 5 minutes.</p>
+    <label class="q">Email <span class="req">*</span></label>
+    <input type="email" name="email" required autocomplete="email"><div class="err">Please enter a valid email.</div>
+    <div class="row">
+      <div><label class="q">First Name <span class="req">*</span></label><input type="text" name="firstName" required autocomplete="given-name"><div class="err">Required</div></div>
+      <div><label class="q">Last Name <span class="req">*</span></label><input type="text" name="lastName" required autocomplete="family-name"><div class="err">Required</div></div>
+    </div>
+    <label class="q">Address <span class="req">*</span></label>
+    <input type="text" name="address" required autocomplete="street-address" placeholder="Street, City, State, ZIP"><div class="err">Required</div>
+    <div class="row">
+      <div><label class="q">Phone Number <span class="req">*</span></label><input type="tel" name="phone" required autocomplete="tel"><div class="err">Required</div></div>
+      <div><label class="q">Date of Birth <span class="req">*</span></label><input type="date" name="dob" required><div class="err">Required</div></div>
+    </div>
+    <label class="q">Gender <span class="req">*</span></label>
+    <div class="opts inline" data-radio="gender" data-required>
+      <label class="opt"><input type="radio" name="gender" value="Male">Male</label>
+      <label class="opt"><input type="radio" name="gender" value="Female">Female</label>
+      <label class="opt"><input type="radio" name="gender" value="Prefer not to say">Prefer not to say</label>
+    </div><div class="err">Please choose one.</div>
+
+    <div class="minor" id="minorBox">
+      <b>This client is under 18.</b> A parent or legal guardian must complete and sign this form.
+      <div class="row">
+        <div><label class="q">Parent/Guardian Full Name <span class="req">*</span></label><input type="text" name="guardianName"><div class="err">Required for minors</div></div>
+        <div><label class="q">Relationship to Client <span class="req">*</span></label><input type="text" name="guardianRelationship"><div class="err">Required for minors</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Emergency Contact</h2>
+    <div class="row">
+      <div><label class="q">Name <span class="req">*</span></label><input type="text" name="ecName" required><div class="err">Required</div></div>
+      <div><label class="q">Phone <span class="req">*</span></label><input type="tel" name="ecPhone" required><div class="err">Required</div></div>
+    </div>
+    <label class="q">Relationship <span class="req">*</span></label>
+    <input type="text" name="ecRelationship" required><div class="err">Required</div>
+  </section>
+
+  <section class="card">
+    <h2>Goals &amp; Referral</h2>
+    <label class="q">What brings you to Beam Hyperbarics? <span class="req">*</span></label>
+    <div class="opts" data-radio="reason" data-required>
+      <label class="opt"><input type="radio" name="reason" value="Optimizing Health & Longevity / General Health & Wellness">Optimizing health &amp; longevity / general wellness</label>
+      <label class="opt"><input type="radio" name="reason" value="Enhancing performance & recovery">Enhancing performance &amp; recovery</label>
+      <label class="opt"><input type="radio" name="reason" value="Treating a specific medical condition">Treating a specific medical condition</label>
+      <label class="opt"><input type="radio" name="reason" value="Pre/Post Op/Surgery">Pre/post op or surgery</label>
+      <label class="opt"><input type="radio" name="reason" value="Referral from a physician">Referral from a physician</label>
+      <label class="opt"><input type="radio" name="reason" value="Other">Other</label>
+    </div><div class="err">Please choose one.</div>
+    <label class="q">Please describe your treatment goals <span class="hint">(optional)</span></label>
+    <textarea name="goals"></textarea>
+    <label class="q">How did you hear about us? <span class="req">*</span></label>
+    <select name="heardFrom" required>
+      <option value="">Select one</option>
+      <option>Instagram</option><option>Google</option><option>Friend or family</option>
+      <option>Physician referral</option><option>Practitioner referral</option>
+      <option>Kollective</option><option>Event</option><option>Other</option>
+    </select><div class="err">Please choose one.</div>
+    <label class="q">Name of referrer <span class="hint">(optional)</span></label>
+    <input type="text" name="referrer">
+  </section>
+
+  <section class="card">
+    <h2>Physician Order</h2>
+    <p class="sub">A physician or nurse practitioner order is required before your first session.</p>
+    <label class="q">Do you need our assistance to obtain a prescription from a referral physician or nurse practitioner? <span class="req">*</span></label>
+    <div class="opts inline" data-radio="rxAssist" data-required>
+      <label class="opt"><input type="radio" name="rxAssist" value="Yes">Yes</label>
+      <label class="opt"><input type="radio" name="rxAssist" value="No">No</label>
+    </div><div class="err">Please choose one.</div>
+    <label class="q">Do you plan on providing a prescription from your own physician? <span class="req">*</span></label>
+    <div class="opts" data-radio="rxProvide" data-required>
+      <label class="opt"><input type="radio" name="rxProvide" value="No">No</label>
+      <label class="opt"><input type="radio" name="rxProvide" value="Yes (uploading below)">Yes, I have it and will upload it below</label>
+      <label class="opt"><input type="radio" name="rxProvide" value="Yes (physician will email it)">Yes, my physician will email it to hello@beam.do</label>
+    </div><div class="err">Please choose one.</div>
+    <div id="rxUpload" class="explain">
+      <label class="q">Upload prescription <span class="hint">(PDF or photo, up to 10 MB)</span></label>
+      <input type="file" id="rxFile" accept="application/pdf,image/*"><div class="err">File must be under 10 MB.</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Health Screening</h2>
+    <p class="sub">Your answers are reviewed by our clinical team before your first session. A "Yes" does not automatically rule you out.</p>
+
+    <label class="q">Are you currently taking any of the following medications? <span class="req">*</span></label>
+    <div class="opts" data-check="medications" data-required>
+      <label class="opt"><input type="checkbox" name="medications" value="Doxorubicin (Adriamycin)">Doxorubicin (Adriamycin)</label>
+      <label class="opt"><input type="checkbox" name="medications" value="Bleomycin">Bleomycin</label>
+      <label class="opt"><input type="checkbox" name="medications" value="Cisplatin">Cisplatin</label>
+      <label class="opt"><input type="checkbox" name="medications" value="Disulfiram (Antabuse)">Disulfiram (Antabuse)</label>
+      <label class="opt"><input type="checkbox" name="medications" value="Mafenide acetate (Sulfamylon)">Mafenide acetate (Sulfamylon)</label>
+      <label class="opt"><input type="checkbox" name="medications" value="NONE of the above" data-none>NONE of the above</label>
+    </div><div class="err">Please select at least one.</div>
+
+    <div id="screening"></div>
+
+    <label class="q">Any other conditions, medications, or recent surgeries we should know about? <span class="hint">(optional)</span></label>
+    <textarea name="otherConditions"></textarea>
+  </section>
+
+  <section class="card waiver">
+    <h2>Waiver &amp; Consent</h2>
+    <p class="sub">Please read each section and initial where indicated.</p>
+    <p><b>About these services.</b> Hyperbaric sessions are clinical services provided by Beam Hyperbarics PLLC, an independent medical practice, under the direction of its supervising physician. Beam Wellness MSO LLC provides non-clinical management and administrative services, owns the hyperbaric equipment, and maintains this intake system on behalf of Beam Hyperbarics PLLC. A physician order is required before a first session. Hyperbaric sessions do not replace care from my own physician.</p>
+
+    <p><b>1. Risks and accurate disclosure.</b> I understand that hyperbaric sessions involve breathing air or concentrated oxygen in a pressurized chamber. Possible effects include ear or sinus pressure, discomfort or barotrauma, temporary changes in vision, fatigue, anxiety or claustrophobia, and, rarely, oxygen toxicity or seizure. I confirm that the health information I provided is complete and accurate, and I will tell the operator right away about any change in my health or medications, or any symptom before, during, or after a session.</p>
+    <div class="init"><input type="text" name="init1" maxlength="5" required placeholder="Initials"><span class="hint">Initial here <span class="req">*</span></span></div>
+
+    <p><b>2. Safety rules, assumption of risk, and release.</b> I will follow all operator instructions and chamber safety rules, including leaving prohibited items outside the chamber (lighters, matches, unapproved electronics, hand warmers, and petroleum or alcohol based products). I may ask to stop a session at any time. I voluntarily assume the risks described above. To the fullest extent permitted by law, I release and agree to hold harmless Beam Hyperbarics PLLC, Beam Wellness MSO LLC, their members, physicians, operators, staff, and agents, and any facility hosting these services, from claims arising from my participation, except claims arising from gross negligence or willful misconduct.</p>
+    <div class="init"><input type="text" name="init2" maxlength="5" required placeholder="Initials"><span class="hint">Initial here <span class="req">*</span></span></div>
+
+    <p><b>3. Privacy and communications.</b> I acknowledge that the Notice of Privacy Practices is available to me on request. I consent to being contacted by email, phone, and text about scheduling, my sessions, and my records.</p>
+    <div class="init"><input type="text" name="init3" maxlength="5" required placeholder="Initials"><span class="hint">Initial here <span class="req">*</span></span></div>
+
+    <p>If the client is under 18, the parent or legal guardian signing below consents on the client's behalf and agrees to these terms for both the client and themself.</p>
+
+    <div data-check="readAll" data-required>
+      <label class="opt"><input type="checkbox" name="readAll" value="Yes"><span><b>I have completely read this waiver and all disclosures.</b></span></label>
+    </div><div class="err">Please confirm.</div>
+
+    <label class="q"><span id="sigLabel">Signature</span> <span class="req">*</span> <span class="hint">(sign with your finger or mouse)</span></label>
+    <div class="sigbox" id="sigWrap"><canvas id="sig"></canvas><div class="ph" id="sigPh">Sign here</div></div>
+    <button type="button" class="linkbtn" id="sigClear">Clear signature</button>
+    <div class="err">Please sign.</div>
+    <label class="q">Full legal name <span class="req">*</span></label>
+    <input type="text" name="signatureName" required><div class="err">Required</div>
+    <p class="hint" style="margin-top:10px">Date: <span id="today"></span></p>
+  </section>
+
+  <button class="submit" type="submit" id="submitBtn">Submit Intake &amp; Waiver</button>
+  <p class="err" id="submitErr" style="text-align:center;margin-top:10px"></p>
+</form>
+</main>
+
+<footer>
+  Hyperbaric services are provided by Beam Hyperbarics PLLC, an independent medical practice.<br>
+  Administered by Beam Wellness MSO LLC &middot; 3818 Spicewood Springs Rd, Suite 300, Austin, TX 78759 &middot; hello@beam.do &middot; 512-222-7721
+</footer>
+
+<script>
+(function(){
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbypwfbGaRVMzevmBhSHsyJfvcr2dU5QIt5AghCP4SZlBnY3WwkcLfb3BthFVNrsJF6M/exec';
+  var f = document.getElementById('f');
+  document.getElementById('today').textContent = new Date().toLocaleDateString();
+
+  // Yes/No screening questions with "If yes, explain"
+  var SCREEN = [
+    ['copd','Do you have chronic obstructive pulmonary disease (COPD)?'],
+    ['implant','Do you have an intrathecal pain pump or any electro stimulation implant device (pacemaker, nerve stimulator, etc.)?'],
+    ['pregnant','Are you pregnant or could you be pregnant?'],
+    ['seizures','Do you have a history of epilepsy or seizures?'],
+    ['earSinus','Do you have any inner ear, sinus, or respiratory disorders?'],
+    ['lungs','Do you have any history of lung complications, scarring on your lungs, or a collapsed lung?'],
+    ['eyeSurgery','Have you ever had eye surgery (other than LASIK), or do you have severe vision complications?'],
+    ['equalizing','Do you have any issues equalizing the pressure in your ears (for example when flying)?'],
+    ['claustrophobia','Do you have a history of claustrophobia?'],
+    ['spherocytosis','Do you have congenital spherocytosis? <span class="hint">(a rare inherited red blood cell disorder; most people answer No)</span>'],
+    ['diabetic','Are you diabetic?'],
+    ['illness','Do you currently have a cold, flu, fever, or congestion?']
+  ];
+  var box = document.getElementById('screening');
+  SCREEN.forEach(function(q){
+    var d = document.createElement('div'); d.className = 'screen';
+    d.innerHTML = '<label class="q">'+q[1]+' <span class="req">*</span></label>'+
+      '<div class="opts inline" data-radio="'+q[0]+'" data-required>'+
+      '<label class="opt"><input type="radio" name="'+q[0]+'" value="No">No</label>'+
+      '<label class="opt"><input type="radio" name="'+q[0]+'" value="Yes">Yes</label></div>'+
+      '<div class="err">Please answer.</div>'+
+      '<div class="explain"><input type="text" name="'+q[0]+'_detail" placeholder="If yes, please explain"></div>';
+    box.appendChild(d);
+    d.querySelectorAll('input[type=radio]').forEach(function(r){
+      r.addEventListener('change', function(){ d.querySelector('.explain').classList.toggle('show', r.value==='Yes' && r.checked); });
+    });
+  });
+
+  // NONE of the above is exclusive
+  f.querySelectorAll('input[name=medications]').forEach(function(c){
+    c.addEventListener('change', function(){
+      if (!c.checked) return;
+      f.querySelectorAll('input[name=medications]').forEach(function(o){
+        if (o!==c && (c.hasAttribute('data-none') || o.hasAttribute('data-none'))) o.checked = false;
+      });
+    });
+  });
+
+  // Rx upload toggle
+  f.querySelectorAll('input[name=rxProvide]').forEach(function(r){
+    r.addEventListener('change', function(){ document.getElementById('rxUpload').classList.toggle('show', /upload/.test(r.value)); });
+  });
+
+  // Minor detection
+  function isMinor(){
+    var v = f.dob.value; if (!v) return false;
+    var d = new Date(v+'T00:00:00'), n = new Date(), age = n.getFullYear()-d.getFullYear();
+    var m = n.getMonth()-d.getMonth(); if (m<0 || (m===0 && n.getDate()<d.getDate())) age--;
+    return age < 18;
+  }
+  f.dob.addEventListener('change', function(){
+    var m = isMinor();
+    document.getElementById('minorBox').classList.toggle('show', m);
+    document.getElementById('sigLabel').textContent = m ? 'Parent/Guardian Signature' : 'Signature';
+  });
+
+  // Signature pad
+  var cv = document.getElementById('sig'), ctx = cv.getContext('2d'), drawing=false, signed=false, last=null;
+  function sizeCanvas(){
+    var r = cv.getBoundingClientRect(), dpr = window.devicePixelRatio||1, keep = signed ? cv.toDataURL() : null;
+    cv.width = r.width*dpr; cv.height = r.height*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.lineWidth=2.2; ctx.lineCap='round'; ctx.lineJoin='round'; ctx.strokeStyle='#0b2a3c';
+    if (keep){ var img=new Image(); img.onload=function(){ ctx.drawImage(img,0,0,r.width,r.height); }; img.src=keep; }
+  }
+  sizeCanvas(); window.addEventListener('resize', sizeCanvas);
+  function pt(e){ var r=cv.getBoundingClientRect(); return {x:e.clientX-r.left, y:e.clientY-r.top}; }
+  cv.addEventListener('pointerdown', function(e){ drawing=true; last=pt(e); cv.setPointerCapture(e.pointerId); e.preventDefault(); });
+  cv.addEventListener('pointermove', function(e){ if(!drawing) return; var p=pt(e);
+    ctx.beginPath(); ctx.moveTo(last.x,last.y); ctx.lineTo(p.x,p.y); ctx.stroke(); last=p;
+    if(!signed){ signed=true; document.getElementById('sigPh').style.display='none'; } });
+  ['pointerup','pointerleave','pointercancel'].forEach(function(t){ cv.addEventListener(t, function(){ drawing=false; }); });
+  document.getElementById('sigClear').onclick = function(){ ctx.clearRect(0,0,cv.width,cv.height); signed=false; document.getElementById('sigPh').style.display='flex'; };
+
+  // Validation
+  function flag(el, errEl){
+    el.classList.add('bad');
+    var e = errEl || el.nextElementSibling;
+    if (e && e.classList.contains('err')) e.classList.add('on');
+  }
+  function validate(){
+    var first=null, ok=true;
+    function fail(el, errEl){ ok=false; flag(el, errEl); if(!first) first=el; }
+    f.querySelectorAll('.bad').forEach(function(x){ x.classList.remove('bad'); });
+    f.querySelectorAll('.err.on').forEach(function(x){ x.classList.remove('on'); });
+    f.querySelectorAll('input[required],select[required],textarea[required]').forEach(function(el){
+      var v = el.value.trim(), bad = !v || (el.type==='email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v));
+      if (bad) fail(el);
+    });
+    if (isMinor()) ['guardianName','guardianRelationship'].forEach(function(n){ if(!f[n].value.trim()) fail(f[n]); });
+    f.querySelectorAll('[data-required]').forEach(function(g){
+      var n = g.getAttribute('data-radio')||g.getAttribute('data-check');
+      if (!f.querySelector('input[name="'+n+'"]:checked')) fail(g);
+    });
+    var sw = document.getElementById('sigWrap');
+    if (!signed) fail(sw, document.getElementById('sigClear').nextElementSibling);
+    var fi = document.getElementById('rxFile'), file = fi.files[0];
+    if (file && file.size > 10*1024*1024) fail(fi);
+    if (first) first.scrollIntoView({behavior:'smooth', block:'center'});
+    return ok;
+  }
+
+  // Clear an error as soon as the field is fixed
+  function clearNear(t){
+    var g = t.closest('[data-radio],[data-check]') || t;
+    g.classList.remove('bad');
+    var e = g.nextElementSibling; if (e && e.classList.contains('err')) e.classList.remove('on');
+  }
+  f.addEventListener('input', function(e){ clearNear(e.target); });
+  f.addEventListener('change', function(e){ clearNear(e.target); });
+  cv.addEventListener('pointerup', function(){ if (signed){ var w=document.getElementById('sigWrap'); w.classList.remove('bad'); document.getElementById('sigClear').nextElementSibling.classList.remove('on'); } });
+
+  function collect(){
+    var a = {};
+    ['email','firstName','lastName','address','phone','dob','ecName','ecPhone','ecRelationship','goals','heardFrom',
+     'referrer','otherConditions','init1','init2','init3','signatureName','guardianName','guardianRelationship'].forEach(function(n){
+      a[n] = (f[n] && f[n].value || '').trim();
+    });
+    if (!isMinor()){ a.guardianName=''; a.guardianRelationship=''; }
+    ['gender','reason','rxAssist','rxProvide'].forEach(function(n){ var c=f.querySelector('input[name="'+n+'"]:checked'); a[n]=c?c.value:''; });
+    a.medications = Array.prototype.map.call(f.querySelectorAll('input[name=medications]:checked'), function(c){ return c.value; }).join('; ');
+    a.readAll = f.readAll.checked ? 'Yes' : '';
+    SCREEN.forEach(function(q){
+      var c=f.querySelector('input[name="'+q[0]+'"]:checked'), v=c?c.value:'';
+      var d=(f[q[0]+'_detail']||{}).value||''; a[q[0]] = (v==='Yes' && d.trim()) ? 'Yes: '+d.trim() : v;
+    });
+    ['init1','init2','init3'].forEach(function(n){ a[n]=a[n].toUpperCase(); });
+    return a;
+  }
+
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var errEl = document.getElementById('submitErr'); errEl.classList.remove('on');
+    if (!validate()){ errEl.textContent='Please complete the highlighted fields.'; errEl.classList.add('on'); return; }
+    var btn = document.getElementById('submitBtn'); btn.disabled=true; btn.textContent='Submitting...';
+    var file = document.getElementById('rxFile').files[0];
+    new Promise(function(res, rej){
+      if (!file || !document.getElementById('rxUpload').classList.contains('show')) return res(null);
+      var rd = new FileReader(); rd.onload = function(){ res({ name: file.name, mimeType: file.type, data: rd.result }); }; rd.onerror = rej; rd.readAsDataURL(file);
+    }).then(function(rx){
+    var payload = { form: 'medical', answers: collect(), signature: cv.toDataURL('image/png'), rxFile: rx };
+    return fetch(ENDPOINT, { method: 'POST', credentials: 'omit', redirect: 'follow',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) })
+      .then(function(res){ return res.json(); })
+      .then(function(r){ if (r && r.ok) done(r.id); else throw new Error(r && r.error || 'Submission failed'); });
+    }).catch(function(err){
+        btn.disabled=false; btn.textContent='Submit Intake & Waiver';
+        errEl.textContent='Something went wrong: '+(err && err.message || err)+'. Please try again or call 512-222-7721.'; errEl.classList.add('on');
+      });
+  });
+
+  function done(id){
+    document.getElementById('app').innerHTML =
+      '<section class="card done"><h2>Thank you, you are all set.</h2>'+
+      '<p>Your intake and waiver have been received.</p>'+
+      '<p class="hint">Reference: '+id+'</p></section>';
+    window.scrollTo(0,0);
+  }
+})();
+</script>
+</body>
+</html>
