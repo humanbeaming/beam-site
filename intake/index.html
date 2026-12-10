@@ -370,7 +370,19 @@
       });
   });
 
+  // Also create or update the client's booking profile (contact details only).
+  function linkBooking(id){
+    try {
+      var a = collect();
+      fetch('https://book.beamhyperbarics.com/api/intake', { method: 'POST', credentials: 'omit', keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ form: 'medical', firstName: a.firstName || '', lastName: a.lastName || '', email: a.email || '', phone: a.phone || '', ref: String(id || '') })
+      }).catch(function(){});
+    } catch (e) {}
+  }
+
   function done(id){
+    linkBooking(id);
     document.getElementById('app').innerHTML =
       '<section class="card done"><h2>Thank you, you are all set.</h2>'+
       '<p>Your intake and waiver have been received.</p>'+
